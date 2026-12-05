@@ -12,6 +12,7 @@ Here are some of the key repositories in this organization:
 
 - **[bhagavad-gita](https://github.com/vedicscriptures/bhagavad-gita)**: The complete text of the Bhagavad Gita, along with translations and commentaries.
 - **[rigveda](https://github.com/vedicscriptures/rigveda)**: The Rigveda texts, translations, and scholarly resources.
+- [yajurveda](https://github.com/vedicscriptures/yajurveda) contains the 40 adhyayas of the Madhyandina Vajasaneyi Samhita.
 - **[upanishads](https://github.com/vedicscriptures/upanishads)**: A collection of Upanishadic texts and their interpretations.
 
 ## Getting Started
@@ -64,6 +65,7 @@ Each dataset has its own license and source attribution.
 | Bhagavad Gita | The repository carries the [GNU GPL v3](https://github.com/vedicscriptures/bhagavad-gita/blob/main/LICENSE). Translations and commentaries are credited individually in the verse records. Check the original edition’s terms when reusing those contributions. |
 | Isha Upanishad | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) for the Devanagari transcription by Sanskrit Wikisource contributors. See the [edition and source](https://github.com/vedicscriptures/upanishads#source-and-license). |
 | Rigveda | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) for the accented Devanagari transcription by Sanskrit Wikisource contributors. See the [edition and sources](https://github.com/vedicscriptures/rigveda#source-and-license). |
+| Shukla Yajurveda (Madhyandina) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) for the Sanskrit Wikisource transcription. See the [edition and source revisions](https://github.com/vedicscriptures/yajurveda#source-and-license). |
 
 ## Contact
 
