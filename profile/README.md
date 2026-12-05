@@ -57,7 +57,13 @@ If you encounter any issues or have suggestions, please open an issue in the rel
 
 ## License
 
-All content in this organization is shared under the MIT License. For more details, see the [LICENSE](LICENSE) file in each repository.
+Each dataset has its own license and source attribution.
+
+| Dataset | License and attribution |
+| --- | --- |
+| Bhagavad Gita | The repository carries the [GNU GPL v3](https://github.com/vedicscriptures/bhagavad-gita/blob/main/LICENSE). Translations and commentaries are credited individually in the verse records. Check the original edition’s terms when reusing those contributions. |
+| Isha Upanishad | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) for the Devanagari transcription by Sanskrit Wikisource contributors. See the [edition and source](https://github.com/vedicscriptures/upanishads#source-and-license). |
+| Rigveda | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) for the accented Devanagari transcription by Sanskrit Wikisource contributors. See the [edition and sources](https://github.com/vedicscriptures/rigveda#source-and-license). |
 
 ## Contact
 
