@@ -65,7 +65,7 @@ Each dataset has its own license and source attribution.
 | Dataset | License and attribution |
 | --- | --- |
 | Bhagavad Gita | The repository carries the [GNU GPL v3](https://github.com/vedicscriptures/bhagavad-gita/blob/main/LICENSE). Translations and commentaries are credited individually in the verse records. Check the original edition’s terms when reusing those contributions. |
-| Isha, Kena, Katha and Prashna Upanishads | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) for the Devanagari transcriptions by Sanskrit Wikisource contributors. See the [sources for each edition](https://github.com/vedicscriptures/upanishads#source-and-license). |
+| Isha, Kena, Katha, Prashna and Mundaka Upanishads | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) for the Devanagari transcriptions by Sanskrit Wikisource contributors. See the [sources for each edition](https://github.com/vedicscriptures/upanishads#source-and-license). |
 | Rigveda | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) for the accented Devanagari transcription by Sanskrit Wikisource contributors. See the [edition and sources](https://github.com/vedicscriptures/rigveda#source-and-license). |
 | Shukla Yajurveda (Madhyandina) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) for the Sanskrit Wikisource transcription. See the [edition and source revisions](https://github.com/vedicscriptures/yajurveda#source-and-license). |
 | Samaveda (Kauthuma) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) for the accented Devanagari transcription by Sanskrit Wikisource contributors. See the [edition and sources](https://github.com/vedicscriptures/samaveda#source-and-license). |
