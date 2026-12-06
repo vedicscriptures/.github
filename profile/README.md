@@ -13,6 +13,7 @@ Here are some of the key repositories in this organization:
 - **[bhagavad-gita](https://github.com/vedicscriptures/bhagavad-gita)**: The complete text of the Bhagavad Gita, along with translations and commentaries.
 - **[rigveda](https://github.com/vedicscriptures/rigveda)**: The Rigveda texts, translations, and scholarly resources.
 - [yajurveda](https://github.com/vedicscriptures/yajurveda) contains the 40 adhyayas of the Madhyandina Vajasaneyi Samhita.
+- [samaveda](https://github.com/vedicscriptures/samaveda) contains the Purvarchika and Uttararchika of the Kauthuma Samhita.
 - **[upanishads](https://github.com/vedicscriptures/upanishads)**: A collection of Upanishadic texts and their interpretations.
 
 ## Getting Started
@@ -66,6 +67,7 @@ Each dataset has its own license and source attribution.
 | Isha Upanishad | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) for the Devanagari transcription by Sanskrit Wikisource contributors. See the [edition and source](https://github.com/vedicscriptures/upanishads#source-and-license). |
 | Rigveda | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) for the accented Devanagari transcription by Sanskrit Wikisource contributors. See the [edition and sources](https://github.com/vedicscriptures/rigveda#source-and-license). |
 | Shukla Yajurveda (Madhyandina) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) for the Sanskrit Wikisource transcription. See the [edition and source revisions](https://github.com/vedicscriptures/yajurveda#source-and-license). |
+| Samaveda (Kauthuma) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) for the accented Devanagari transcription by Sanskrit Wikisource contributors. See the [edition and sources](https://github.com/vedicscriptures/samaveda#source-and-license). |
 
 ## Contact
 
