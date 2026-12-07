@@ -1,21 +1,15 @@
 # Vedic Scriptures
 
-Welcome to the Vedic Scriptures GitHub organization! This repository is dedicated to preserving, sharing, and studying ancient Vedic texts and scriptures.
+Read six Sanskrit collections online or retrieve individual passages as JSON over HTTPS. Each collection links to its own reader, API and downloadable dataset.
 
-## Overview
-
-The Vedic Scriptures organization aims to make ancient Vedic knowledge accessible to everyone. We provide a comprehensive collection of texts, translations, commentaries, and resources for students, scholars, and anyone interested in Vedic literature.
-
-## Repositories
-
-Here are some of the key repositories in this organization:
-
-- **[bhagavad-gita](https://github.com/vedicscriptures/bhagavad-gita)**: The complete text of the Bhagavad Gita, along with translations and commentaries.
-- **[rigveda](https://github.com/vedicscriptures/rigveda)**: The Rigveda texts, translations, and scholarly resources.
-- [yajurveda](https://github.com/vedicscriptures/yajurveda) contains the 40 adhyayas of the Madhyandina Vajasaneyi Samhita.
-- [samaveda](https://github.com/vedicscriptures/samaveda) contains the Purvarchika and Uttararchika of the Kauthuma Samhita.
-- [atharvaveda](https://github.com/vedicscriptures/atharvaveda) contains the 20 kandas of the Shaunaka Samhita.
-- **[upanishads](https://github.com/vedicscriptures/upanishads)**: A collection of Upanishadic texts and their interpretations.
+| Collection | Read online | JSON API | Offline data |
+| --- | --- | --- | --- |
+| [Bhagavad Gita](https://github.com/vedicscriptures/bhagavad-gita) | [Reader and endpoints](https://vedicscriptures.github.io/docs/bhagavad-gita/) | [Open JSON](https://vedicscriptures.github.io/bhagavad-gita/) | [Kaggle](https://www.kaggle.com/datasets/ptprashanttripathi/bhagavad-gita-api-database) |
+| [Rigveda](https://github.com/vedicscriptures/rigveda) | [Reader and endpoints](https://vedicscriptures.github.io/docs/rigveda/) | [Open JSON](https://vedicscriptures.github.io/rigveda/) | [Kaggle](https://www.kaggle.com/datasets/ptprashanttripathi/rigveda-api-database) |
+| [Yajurveda](https://github.com/vedicscriptures/yajurveda) | [Reader and endpoints](https://vedicscriptures.github.io/docs/yajurveda/) | [Open JSON](https://vedicscriptures.github.io/yajurveda/) | [Kaggle](https://www.kaggle.com/datasets/ptprashanttripathi/yajurveda-api-database) |
+| [Samaveda](https://github.com/vedicscriptures/samaveda) | [Reader and endpoints](https://vedicscriptures.github.io/docs/samaveda/) | [Open JSON](https://vedicscriptures.github.io/samaveda/) | [Kaggle](https://www.kaggle.com/datasets/ptprashanttripathi/samaveda-api-database) |
+| [Atharvaveda](https://github.com/vedicscriptures/atharvaveda) | [Reader and endpoints](https://vedicscriptures.github.io/docs/atharvaveda/) | [Open JSON](https://vedicscriptures.github.io/atharvaveda/) | [Kaggle](https://www.kaggle.com/datasets/ptprashanttripathi/atharvaveda-api-database) |
+| [Upanishads](https://github.com/vedicscriptures/upanishads) | [Reader and endpoints](https://vedicscriptures.github.io/docs/upanishads/) | [Open JSON](https://vedicscriptures.github.io/upanishads/) | [Kaggle](https://www.kaggle.com/datasets/ptprashanttripathi/upanishads-api-database) |
 
 ## Getting Started
 
@@ -73,7 +67,7 @@ Each dataset has its own license and source attribution.
 
 ## Contact
 
-For any inquiries or further information, feel free to reach out to us via email at [vedic.scriptures@outlook.com](mail:vedic.scriptures@outlook.com).
+For any inquiries or further information, feel free to reach out to us via email at [vedic.scriptures@outlook.com](mailto:vedic.scriptures@outlook.com).
 
 Thank you for visiting Vedic Scriptures on GitHub. We hope you find these resources valuable in your studies and exploration of Vedic literature.
 
