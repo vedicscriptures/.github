@@ -59,11 +59,11 @@ Each dataset has its own license and source attribution.
 | Dataset | License and attribution |
 | --- | --- |
 | Bhagavad Gita | The repository carries the [GNU GPL v3](https://github.com/vedicscriptures/bhagavad-gita/blob/main/LICENSE). Translations and commentaries are credited individually in the verse records. Check the original edition’s terms when reusing those contributions. |
-| 108 Upanishads of the Muktika catalogue | [CC BY-SA 4.0](https://github.com/vedicscriptures/upanishads/blob/main/LICENSE) · [Books and editions](https://github.com/vedicscriptures/upanishads#source-and-license) |
-| Rigveda | [CC BY-SA 4.0](https://github.com/vedicscriptures/rigveda/blob/main/LICENSE) · [Books and editions](https://github.com/vedicscriptures/rigveda#source-and-license) |
-| Shukla Yajurveda (Madhyandina) | [CC BY-SA 4.0](https://github.com/vedicscriptures/yajurveda/blob/main/LICENSE) · [Books and editions](https://github.com/vedicscriptures/yajurveda#source-and-license) |
-| Samaveda (Kauthuma) | [CC BY-SA 4.0](https://github.com/vedicscriptures/samaveda/blob/main/LICENSE) · [Books and editions](https://github.com/vedicscriptures/samaveda#source-and-license) |
-| Atharvaveda (Shaunaka) | [CC BY-SA 4.0](https://github.com/vedicscriptures/atharvaveda/blob/main/LICENSE) · [Books and editions](https://github.com/vedicscriptures/atharvaveda#source-and-license) |
+| 108 Upanishads of the Muktika catalogue | [GPL-3.0](https://github.com/vedicscriptures/upanishads/blob/main/LICENSE) · [Books and editions](https://github.com/vedicscriptures/upanishads#source-and-license) |
+| Rigveda | [GPL-3.0](https://github.com/vedicscriptures/rigveda/blob/main/LICENSE) · [Books and editions](https://github.com/vedicscriptures/rigveda#source-and-license) |
+| Shukla Yajurveda (Madhyandina) | [GPL-3.0](https://github.com/vedicscriptures/yajurveda/blob/main/LICENSE) · [Books and editions](https://github.com/vedicscriptures/yajurveda#source-and-license) |
+| Samaveda (Kauthuma) | [GPL-3.0](https://github.com/vedicscriptures/samaveda/blob/main/LICENSE) · [Books and editions](https://github.com/vedicscriptures/samaveda#source-and-license) |
+| Atharvaveda (Shaunaka) | [GPL-3.0](https://github.com/vedicscriptures/atharvaveda/blob/main/LICENSE) · [Books and editions](https://github.com/vedicscriptures/atharvaveda#source-and-license) |
 
 ## Contact
 
